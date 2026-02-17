@@ -25,3 +25,4 @@ def multiply(a: int, b: int) -> int:
 
 if __name__ == "__main__":
     print(greet("GuardSpine"))
+
